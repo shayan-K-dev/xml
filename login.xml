@@ -1,0 +1,18 @@
+<aptechlogin xmlns:login="https://aptech/login"
+xmlns:registration="https://aptech/registration">
+
+<!-- Login: username and password -->
+<login:student>
+<login:uname>username: Shayan</login:uname>
+<login:pwd>password:123</login:pwd>
+</login:student>
+
+<!-- Registration: username and password -->
+<registration:student>
+<registration:uname>username: Shayan</registration:uname>
+<registration:email>Email: shayan@gmail.com</registration:email>
+<registration:pwd>password:123</registration:pwd>
+</registration:student>
+
+
+</aptechlogin>
