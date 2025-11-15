@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+    <ordrID>12345</ordrID>
+    <customer>
+         <name>Ali Khan</name>
+         <email>ali@example.com</email>
+    </customer>
+    <items>
+        <item>
+            <name>Wireless Mouse</name>
+            <price>1500</price>
+            <quantity>1</quantity>
+        </item>
+                <item>
+            <name>USB</name>
+            <price>2500</price>
+            <quantity>1</quantity>
+        </item> 
+    </items>
+    <totalAmount>4000</totalAmount>
+</orders>
